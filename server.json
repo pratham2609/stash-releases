@@ -9,19 +9,23 @@
     "source": "github",
     "id": "1490438591"
   },
-  "version": "0.1.0-beta.7",
+  "version": "0.1.0-beta.8",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.7/stash-mcp-0.1.0-beta.7-macos-arm64.mcpb",
-      "fileSha256": "082f1dc1f0370bb2a7267df87ef12891bee710bb20f821e2cdd290710b004dde",
-      "transport": { "type": "stdio" }
+      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.8/stash-mcp-0.1.0-beta.8-macos-arm64.mcpb",
+      "fileSha256": "8caee24e3cae282f1b822377d52dcc10fadc5398e68374450c49f30e5ac46885",
+      "transport": {
+        "type": "stdio"
+      }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.7/stash-mcp-0.1.0-beta.7-linux-x64.mcpb",
-      "fileSha256": "a00b353dc6747db778d89ac40a7b1ac72d8ff298c07833b049649168fdc8ffd5",
-      "transport": { "type": "stdio" }
+      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.8/stash-mcp-0.1.0-beta.8-linux-x64.mcpb",
+      "fileSha256": "a4f1734e3d611004761f2319aee034c5a27fa427246595c5d357a8caebec9bb6",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
