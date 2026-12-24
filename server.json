@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pratham2609/stash",
+  "title": "Stash",
+  "description": "Use secrets from your local Stash vault in agents. No tool ever returns a secret value.",
+  "websiteUrl": "https://stash.fynshyt.in",
+  "repository": {
+    "url": "https://github.com/pratham2609/stash-releases",
+    "source": "github",
+    "id": "1490438591"
+  },
+  "version": "0.1.0-beta.7",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.7/stash-mcp-0.1.0-beta.7-macos-arm64.mcpb",
+      "fileSha256": "082f1dc1f0370bb2a7267df87ef12891bee710bb20f821e2cdd290710b004dde",
+      "transport": { "type": "stdio" }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/pratham2609/stash-releases/releases/download/v0.1.0-beta.7/stash-mcp-0.1.0-beta.7-linux-x64.mcpb",
+      "fileSha256": "a00b353dc6747db778d89ac40a7b1ac72d8ff298c07833b049649168fdc8ffd5",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
